@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Triggers</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=Syne:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Syne', sans-serif;
+      background: #0d0d0f;
+      color: #e8e6e0;
+      min-height: 100vh;
+      padding: 3rem 2rem;
+    }
+
+    .page-header {
+      margin-bottom: 3.5rem;
+    }
+
+    .page-header .label {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 11px;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: #5a8a6a;
+      margin-bottom: 0.5rem;
+    }
+
+    .page-header h1 {
+      font-size: clamp(1.8rem, 4vw, 2.8rem);
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: #e8e6e0;
+      line-height: 1.1;
+    }
+
+    .page-header h1 span {
+      color: #3ddc84;
+    }
+
+    .section {
+      margin-bottom: 3rem;
+      border: 0.5px solid #2a2a30;
+      border-radius: 12px;
+      overflow: hidden;
+      background: #141418;
+      transition: border-color 0.2s;
+    }
+
+    .section:hover {
+      border-color: #3a3a45;
+    }
+
+    .section-header {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding: 1.25rem 1.5rem;
+      border-bottom: 0.5px solid #2a2a30;
+      background: #111115;
+    }
+
+    .section-badge {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 10px;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      padding: 4px 10px;
+      border-radius: 4px;
+      background: #1a3a25;
+      color: #3ddc84;
+      border: 0.5px solid #2a5a38;
+      white-space: nowrap;
+    }
+
+    .section-title {
+      font-size: 1rem;
+      font-weight: 700;
+      color: #d8d5cc;
+      letter-spacing: -0.01em;
+    }
+
+    .video-wrapper {
+      padding: 1.5rem;
+    }
+
+    .video-wrapper embed {
+      width: 100%;
+      border-radius: 8px;
+      background: #0a0a0c;
+      display: block;
+      aspect-ratio: 16/9;
+      border: 0.5px solid #2a2a30;
+    }
+
+    .divider {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      margin: 0 0 3rem;
+    }
+
+    .divider::before,
+    .divider::after {
+      content: '';
+      flex: 1;
+      height: 0.5px;
+      background: #2a2a30;
+    }
+
+    .divider-dot {
+      width: 4px;
+      height: 4px;
+      border-radius: 50%;
+      background: #3ddc84;
+      opacity: 0.5;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="page-header">
+    <p class="label">Documentation &mdash; Database</p>
+    <h1>Trigger <span>Functions</span></h1>
+  </div>
+
+  <div class="section">
+    <div class="section-header">
+      <span class="section-badge">01 &mdash; XAMPP</span>
+      <span class="section-title">XAMPP Trigger Function &amp; Output</span>
+    </div>
+    <div class="video-wrapper">
+      <embed src="Screen Record/xampp_rec.mp4" type="video/mp4">
+    </div>
+  </div>
+
+  <div class="divider"><div class="divider-dot"></div></div>
+
+  <div class="section">
+    <div class="section-header">
+      <span class="section-badge">02 &mdash; SQL</span>
+      <span class="section-title">SQL Manual Code Trigger Function &amp; Output</span>
+    </div>
+    <div class="video-wrapper">
+      <embed src="Screen Record/sql_record.mp4" type="video/mp4">
+    </div>
+  </div>
+
+</body>
+</html>
